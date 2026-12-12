@@ -1,0 +1,59 @@
+{
+  "goodmem": {
+    "after_delete": {
+      "alice_supply_query_top_hit": "supply",
+      "bob_top_hit": "beta",
+      "corrected_record_absent_by_id_and_search": true
+    },
+    "alice_top_hit": "alpha",
+    "bob_top_hit": "beta",
+    "boundary": {
+      "enrolled_space_viewer": {
+        "alice_top_hit": "alpha",
+        "delete_alice": 403,
+        "read_alice": 200,
+        "read_bob": 403
+      },
+      "scoped_key": {
+        "alice_top_hit": "alpha",
+        "delete_alice": 403,
+        "read_alice": 200,
+        "read_bob": 403
+      },
+      "viewer_read_alice_after_role_revocation": 403
+    },
+    "correction": {
+      "new_top_hit": "alpha-v2",
+      "same_id": false
+    },
+    "source_text_and_metadata_verified": [
+      "alpha",
+      "beta",
+      "supply"
+    ],
+    "version": "server-v1.0.347"
+  },
+  "mem0_oss": {
+    "after_delete": {
+      "alice_supply_query_top_hit": "supply",
+      "bob_top_hit": "beta",
+      "corrected_record_absent_by_id_and_search": true
+    },
+    "alice_top_hit": "alpha",
+    "bob_top_hit": "beta",
+    "boundary": {
+      "search_without_filter": "ValueError",
+      "trusted_caller_get_by_id": "beta"
+    },
+    "correction": {
+      "new_top_hit": "alpha-v2",
+      "same_id": true
+    },
+    "source_text_and_metadata_verified": [
+      "alpha",
+      "beta",
+      "supply"
+    ],
+    "version": "2.2.1"
+  }
+}

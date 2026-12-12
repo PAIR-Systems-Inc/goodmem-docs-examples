@@ -1,0 +1,245 @@
+{
+  "overall": {
+    "full": {
+      "turns": 36,
+      "exact": 36,
+      "cost_usd": "0.190656",
+      "cost_per_exact_usd": 0.005296,
+      "median_turn_ms": 2247.24,
+      "context_ms": 0.286,
+      "elapsed_ms": 79701.234,
+      "input_tokens": 118827,
+      "cached_input_tokens": 77312,
+      "output_tokens": 11495,
+      "reasoning_tokens": 10724,
+      "total_tokens": 130322,
+      "three_correct": 12,
+      "conversations": 12,
+      "median_conversation_ms": 6268.301
+    },
+    "compact": {
+      "turns": 36,
+      "exact": 36,
+      "cost_usd": "0.174186",
+      "cost_per_exact_usd": 0.0048385,
+      "median_turn_ms": 2587.236,
+      "context_ms": 564.408,
+      "elapsed_ms": 99567.942,
+      "input_tokens": 80304,
+      "cached_input_tokens": 41472,
+      "output_tokens": 12631,
+      "reasoning_tokens": 11860,
+      "total_tokens": 92935,
+      "three_correct": 12,
+      "conversations": 12,
+      "median_conversation_ms": 8636.31
+    }
+  },
+  "compact_vs_full": {
+    "cost_usd": {
+      "pairs_lower": 9,
+      "pairs": 12,
+      "aggregate_pct_reduction": 8.639
+    },
+    "input_tokens": {
+      "pairs_lower": 12,
+      "pairs": 12,
+      "aggregate_pct_reduction": 32.419
+    },
+    "total_tokens": {
+      "pairs_lower": 12,
+      "pairs": 12,
+      "aggregate_pct_reduction": 28.688
+    },
+    "elapsed_ms": {
+      "pairs_lower": 3,
+      "pairs": 12,
+      "aggregate_pct_reduction": -24.926
+    }
+  },
+  "by_turn": {
+    "1": {
+      "full": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.070882",
+        "cost_per_exact_usd": 0.00590683,
+        "median_turn_ms": 2682.176,
+        "context_ms": 0.084,
+        "elapsed_ms": 33039.079,
+        "input_tokens": 29633,
+        "cached_input_tokens": 13824,
+        "output_tokens": 5392,
+        "reasoning_tokens": 5212,
+        "total_tokens": 35025
+      },
+      "compact": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.073734",
+        "cost_per_exact_usd": 0.0061445,
+        "median_turn_ms": 2880.164,
+        "context_ms": 224.682,
+        "elapsed_ms": 35123.553,
+        "input_tokens": 29628,
+        "cached_input_tokens": 13824,
+        "output_tokens": 5869,
+        "reasoning_tokens": 5689,
+        "total_tokens": 35497
+      }
+    },
+    "2": {
+      "full": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.064294",
+        "cost_per_exact_usd": 0.00535783,
+        "median_turn_ms": 1444.253,
+        "context_ms": 0.101,
+        "elapsed_ms": 19549.498,
+        "input_tokens": 43925,
+        "cached_input_tokens": 25344,
+        "output_tokens": 2410,
+        "reasoning_tokens": 2227,
+        "total_tokens": 46335
+      },
+      "compact": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.056064",
+        "cost_per_exact_usd": 0.004672,
+        "median_turn_ms": 2167.457,
+        "context_ms": 193.838,
+        "elapsed_ms": 24067.434,
+        "input_tokens": 30396,
+        "cached_input_tokens": 13824,
+        "output_tokens": 2668,
+        "reasoning_tokens": 2485,
+        "total_tokens": 33064
+      }
+    },
+    "3": {
+      "full": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.055480",
+        "cost_per_exact_usd": 0.00462333,
+        "median_turn_ms": 2251.922,
+        "context_ms": 0.101,
+        "elapsed_ms": 27112.657,
+        "input_tokens": 45269,
+        "cached_input_tokens": 38144,
+        "output_tokens": 3693,
+        "reasoning_tokens": 3285,
+        "total_tokens": 48962
+      },
+      "compact": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.044388",
+        "cost_per_exact_usd": 0.003699,
+        "median_turn_ms": 2724.597,
+        "context_ms": 145.888,
+        "elapsed_ms": 40376.955,
+        "input_tokens": 20280,
+        "cached_input_tokens": 13824,
+        "output_tokens": 4094,
+        "reasoning_tokens": 3686,
+        "total_tokens": 24374
+      }
+    }
+  },
+  "by_pass": {
+    "0": {
+      "full": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.063566",
+        "cost_per_exact_usd": 0.00529717,
+        "median_turn_ms": 2316.939,
+        "context_ms": 0.093,
+        "elapsed_ms": 27277.696,
+        "input_tokens": 39613,
+        "cached_input_tokens": 26240,
+        "output_tokens": 3950,
+        "reasoning_tokens": 3693,
+        "total_tokens": 43563
+      },
+      "compact": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.059488",
+        "cost_per_exact_usd": 0.00495733,
+        "median_turn_ms": 2658.144,
+        "context_ms": 259.824,
+        "elapsed_ms": 36284.531,
+        "input_tokens": 26771,
+        "cached_input_tokens": 13824,
+        "output_tokens": 4447,
+        "reasoning_tokens": 4190,
+        "total_tokens": 31218
+      }
+    },
+    "1": {
+      "full": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.065744",
+        "cost_per_exact_usd": 0.00547867,
+        "median_turn_ms": 2223.722,
+        "context_ms": 0.096,
+        "elapsed_ms": 25325.523,
+        "input_tokens": 39610,
+        "cached_input_tokens": 23680,
+        "output_tokens": 3674,
+        "reasoning_tokens": 3417,
+        "total_tokens": 43284
+      },
+      "compact": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.056410",
+        "cost_per_exact_usd": 0.00470083,
+        "median_turn_ms": 2558.366,
+        "context_ms": 163.064,
+        "elapsed_ms": 30057.601,
+        "input_tokens": 26765,
+        "cached_input_tokens": 13824,
+        "output_tokens": 3936,
+        "reasoning_tokens": 3679,
+        "total_tokens": 30701
+      }
+    },
+    "2": {
+      "full": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.061346",
+        "cost_per_exact_usd": 0.00511217,
+        "median_turn_ms": 2165.934,
+        "context_ms": 0.097,
+        "elapsed_ms": 27098.015,
+        "input_tokens": 39604,
+        "cached_input_tokens": 27392,
+        "output_tokens": 3871,
+        "reasoning_tokens": 3614,
+        "total_tokens": 43475
+      },
+      "compact": {
+        "turns": 12,
+        "exact": 12,
+        "cost_usd": "0.058288",
+        "cost_per_exact_usd": 0.00485733,
+        "median_turn_ms": 2508.903,
+        "context_ms": 141.52,
+        "elapsed_ms": 33225.81,
+        "input_tokens": 26768,
+        "cached_input_tokens": 13824,
+        "output_tokens": 4248,
+        "reasoning_tokens": 3991,
+        "total_tokens": 31016
+      }
+    }
+  },
+  "misses": []
+}

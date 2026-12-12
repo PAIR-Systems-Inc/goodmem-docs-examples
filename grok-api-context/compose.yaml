@@ -1,0 +1,41 @@
+# Ephemeral local test server. Only its REST endpoint is published to host loopback.
+networks:
+  loopback: {}
+  default:
+    internal: true
+services:
+  db:
+    image: ghcr.io/pair-systems-inc/goodmem-pgvector:18@sha256:f384a348525333fa4f9ad0e236c6011f2403e505bee4be7654d5b71133f44b6c
+    environment:
+      POSTGRES_PASSWORD: disposable
+      POSTGRES_DB: fixture
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "fixture"]
+      interval: 1s
+      timeout: 3s
+      retries: 45
+
+  goodmem:
+    image: ghcr.io/pair-systems-inc/goodmem/server:v1.0.347@sha256:bd9a2b81736406e7877d2429db3468588202fdedc955bb77cf25353a5df76519
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/fixture
+      DB_USER: postgres
+      DB_PASSWORD: disposable
+      GOODMEM_REST_TLS_ENABLED: "false"
+      GOODMEM_GRPC_TLS_ENABLED: "false"
+      GOODMEM_DISABLE_EXECUTABLE_EXTENSIONS: "true"
+      JAVA_TOOL_OPTIONS: -Xmx1g -XX:ActiveProcessorCount=2
+
+    ports:
+      - "127.0.0.1::8080"
+    networks: [default, loopback]
+
+  probe:
+    image: python:3.12-slim@sha256:09f7da3bc104798d0afb40bc08d23ab2da20a76130cec1f2ef170848f5d85217
+    user: "65534:65534"
+    volumes:
+      - ./embeddings.py:/app/embeddings.py:ro
+    command: ["python", "-u", "/app/embeddings.py"]
